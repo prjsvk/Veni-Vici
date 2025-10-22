@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veni Vici - Discover Art</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Veni Vici</h1>
+            <p>Discover amazing artworks from The Metropolitan Museum of Art</p>
+        </header>
+
+        <main>
+            <div class="discovery-section">
+                <div id="current-item" class="item-card">
+                    <div class="image-container">
+                        <img id="item-image" src="" alt="Artwork" style="display: none;">
+                        <div id="loading-spinner" class="spinner" style="display: none;"></div>
+                    </div>
+                    <div class="item-details">
+                        <h2 id="item-title">Click Discover to start your journey!</h2>
+                        <div class="attributes">
+                            <p><strong>Artist:</strong> <span id="artist" class="clickable-attribute">-</span></p>
+                            <p><strong>Date:</strong> <span id="date" class="clickable-attribute">-</span></p>
+                            <p><strong>Culture:</strong> <span id="culture" class="clickable-attribute">-</span></p>
+                            <p><strong>Department:</strong> <span id="department" class="clickable-attribute">-</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="discover-btn" class="discover-btn">Discover New Art</button>
+            </div>
+
+            <div class="sidebar">
+                <div class="ban-list-section">
+                    <h3>Ban List <span id="ban-count">(0)</span></h3>
+                    <div id="ban-list" class="ban-list">
+                        <p class="empty-message">No banned attributes yet</p>
+                    </div>
+                </div>
+
+                <div class="history-section">
+                    <h3>Recently Viewed <span id="history-count">(0)</span></h3>
+                    <div id="history" class="history-grid">
+                        <p class="empty-message">No history yet</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
